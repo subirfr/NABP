@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "title": "Status Assessment of Tibetan Refugees in Nepal",
+    "client": "Les Amis du Tibet, Luxembourg",
+    "duration": "Nov 2024 - Apr 2025",
+    "description": "Evaluation of refugee living conditions and rights.",
+    "outcomes": "Policy recommendations report.",
+    "image": "project1.jpg"
+  },
+  {
+    "id": 2,
+    "title": "Climate Resilience in Rural Agriculture",
+    "client": "Ministry of Agriculture, Nepal",
+    "duration": "Jan 2024 - Dec 2024",
+    "description": "Research on the impact of climate change on crop yields in rural districts.",
+    "outcomes": "Sustainable farming toolkit for 500+ farmers.",
+    "image": "project2.jpg"
+  },
+  {
+    "id": 3,
+    "title": "Urban Youth Employment Study",
+    "client": "International Labor Organization (ILO)",
+    "duration": "June 2023 - Dec 2023",
+    "description": "Comprehensive survey of employment challenges for youth in Kathmandu Valley.",
+    "outcomes": "Published research paper and policy brief.",
+    "image": "project3.jpg"
+  }
+]

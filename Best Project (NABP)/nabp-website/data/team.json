@@ -1,0 +1,23 @@
+[
+    {
+        "id": 1,
+        "name": "Dr. Ram Thapa",
+        "role": "Executive Director",
+        "bio": "Over 20 years of experience in social research and policy development.",
+        "image": "team1.jpg"
+    },
+    {
+        "id": 2,
+        "name": "Sita Sharma",
+        "role": "Lead Researcher",
+        "bio": "Specializes in gender studies and community development projects.",
+        "image": "team2.jpg"
+    },
+    {
+        "id": 3,
+        "name": "Binod K.C.",
+        "role": "Project Manager",
+        "bio": "Expert in field operations and stakeholder management.",
+        "image": "team3.jpg"
+    }
+]

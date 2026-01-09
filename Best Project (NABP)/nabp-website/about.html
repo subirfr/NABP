@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - NABP</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Open+Sans:wght@400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <img src="images/logo.png" alt="NABP Logo"
+                    onerror="this.src='https://via.placeholder.com/50?text=Logo'">
+                <div class="logo-text">
+                    <h1>NABP</h1>
+                    <span>Nepal Anusandhan Tatha Bikas Pratisthan</span>
+                </div>
+            </a>
+
+            <nav>
+                <div class="mobile-toggle"><i class="fas fa-bars"></i></div>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li class="dropdown">
+                        <a href="about.html" class="nav-link" style="color: var(--primary-color);">About Us <i
+                                class="fas fa-chevron-down"></i></a>
+                        <div class="dropdown-content">
+                            <a href="#who-we-are">Who We Are</a>
+                            <a href="#our-team">Our People</a>
+                            <a href="#clients">Our Clients</a>
+                        </div>
+                    </li>
+                    <li><a href="services.html" class="nav-link">Services</a></li>
+                    <li><a href="projects.html" class="nav-link">Projects</a></li>
+                    <li><a href="blog.html" class="nav-link">Blog</a></li>
+                    <li><a href="#contact" class="btn">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="page-header"
+        style="background-color: var(--primary-color); color: white; padding: 60px 0; text-align: center;">
+        <div class="container">
+            <h1>About Us</h1>
+            <p>Dedicated to research, development, and social impact.</p>
+        </div>
+    </div>
+
+    <section id="who-we-are">
+        <div class="container">
+            <div class="section-title">
+                <h2>Who We Are</h2>
+            </div>
+            <div style="max-width: 800px; margin: 0 auto; text-align: justify; color: var(--text-light);">
+                <p>Nepal Anusandhan Tatha Bikas Pratisthan (NABP) is a leading not-for-profit organization committed to
+                    fostering sustainable development in Nepal through evidence-based research and policy analysis.
+                    Established with the vision of bridging the gap between field realities and national policies, NABP
+                    works closely with government bodies, international development partners, and local communities.</p>
+                <br>
+                <p>Our multidisciplinary team comprises experts in sociology, economics, anthropology, and agriculture,
+                    ensuring a holistic approach to every project we undertake. We believe that true development is
+                    inclusive, participatory, and data-driven.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-light" id="mission">
+        <div class="container">
+            <div class="grid-2" style="display: grid; grid-template-columns: 1fr 1fr; gap: 40px;">
+                <div class="mission-box">
+                    <h3>Our Mission</h3>
+                    <p>To conduct high-quality, actionable research that empowers marginalized communities and informs
+                        effective policy-making for a just society.</p>
+                </div>
+                <div class="vision-box">
+                    <h3>Our Vision</h3>
+                    <p>A prosperous, equitable Nepal where development interventions are guided by rigorous evidence and
+                        a deep understanding of local contexts.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="our-team">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our People</h2>
+            </div>
+            <div class="team-grid" id="team-container"
+                style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px;">
+                <!-- Dynamically populated from team.json -->
+            </div>
+        </div>
+    </section>
+
+    <section id="clients" class="bg-light">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Clients & Partners</h2>
+            </div>
+            <div style="text-align: center;">
+                <p>We have worked with a diverse range of organizations including UN agencies, Nepal Government
+                    ministries, and international NGOs.</p>
+                <!-- Add client logos grid here if needed -->
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>NABP</h4>
+                    <p>Nepal Anusandhan Tatha Bikas Pratisthan</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact Us</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> Kathmandu, Nepal</p>
+                    <p><i class="fas fa-envelope"></i> info@nabp.org.np</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Follow Us</h4>
+                    <p>Social links here.</p>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2024 NABP. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

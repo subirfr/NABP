@@ -1,0 +1,30 @@
+[
+    {
+        "id": "research",
+        "title": "Social Science Research",
+        "shortDescription": "In-depth qualitative and quantitative research for impactful insights.",
+        "fullDescription": "We conduct rigorous social science research using modern methodologies. Our team specializes in field surveys, data analysis, and ethnography to understand complex societal issues.",
+        "icon": "fas fa-search"
+    },
+    {
+        "id": "policy",
+        "title": "Policy Analysis",
+        "shortDescription": "Evidence-based policy recommendations for government and NGOs.",
+        "fullDescription": "Bridging the gap between research and policy. We analyze existing policies and propose data-driven improvements to foster development and equity.",
+        "icon": "fas fa-file-contract"
+    },
+    {
+        "id": "training",
+        "title": "Capacity Building",
+        "shortDescription": "Training programs for institutions and community groups.",
+        "fullDescription": "Empowering organizations through knowledge transfer. We offer workshops on research methods, project management, and community engagement.",
+        "icon": "fas fa-users"
+    },
+    {
+        "id": "evaluation",
+        "title": "Monitoring & Evaluation",
+        "shortDescription": "Third-party assessment of project impact and efficiency.",
+        "fullDescription": "Ensuring accountability and learning. We provide independent monitoring and evaluation services to measure the success and impact of development projects.",
+        "icon": "fas fa-chart-line"
+    }
+]
